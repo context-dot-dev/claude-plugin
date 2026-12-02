@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "context": {
+      "type": "http",
+      "url": "https://mcp.context.dev/mcp",
+      "note": "Context.dev hosted MCP server. Uses OAuth: on first connection Grok Build opens the Context.dev sign-in page in your browser, with no API key to paste. Tools include web-search, web-scrape, web-answers, get-news-search, scholar-search, company-search, people-search, people-enrich, brand tools, parse-document, monitors, batches and account usage."
+    }
+  }
+}
