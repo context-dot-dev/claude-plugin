@@ -39,6 +39,10 @@ Use Context.dev to retrieve the brand profile for linear.app, including its logo
 - Guidance that routes each request to the smallest suitable Context.dev tool
 - Search, sourced answers, news, scraping, crawling, extraction, parsing, brand, company, people, screenshot, usage, request-log, monitor, webhook, feedback, and batch workflows
 
+## Grok Build
+
+The [`grok/`](grok) folder is the Context.dev plugin for Grok Build. It uses the same hosted MCP server, without the Claude profile, and adds skills that route Grok's web search, page reading, and lead enrichment to Context.dev. See [grok/README.md](grok/README.md).
+
 ## People data
 
 The people tools return professional information, including work emails, collected from public sources and licensed data providers under our legitimate interest in providing business data. To have your information removed, email [privacy@context.dev](mailto:privacy@context.dev); see our [privacy policy](https://www.context.dev/privacy).
