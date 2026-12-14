@@ -1,7 +1,7 @@
 {
   "name": "context-dev",
   "displayName": "Context.dev",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Give Claude live web and document context through search, research, scraping, crawling, parsing, brand, company and people intelligence, monitoring, usage, and request logs.",
   "author": {
     "name": "Context.dev",
@@ -23,6 +23,5 @@
     "monitoring",
     "batches",
     "mcp"
-  ],
-  "icon": "./.claude-plugin/icon.png"
+  ]
 }
