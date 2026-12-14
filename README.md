@@ -6,13 +6,7 @@ The official [Context.dev](https://context.dev) plugin for Claude. Search and re
 
 Install **Context.dev** from Claude's plugin directory, then authenticate when Claude opens the Context.dev OAuth flow. No API key needs to be copied into Claude.
 
-For local development:
-
-```bash
-git clone https://github.com/context-dot-dev/claude-plugin.git
-claude plugin validate --strict ./claude-plugin
-claude --plugin-dir ./claude-plugin
-```
+For local development, use a checkout of the `release/claude-directory` branch. Follow the [Claude Code plugin testing instructions](https://code.claude.com/docs/en/plugins/publish#prepare-your-plugin-for-release) to validate the checkout and load it for a single session.
 
 In Claude Code, open `/mcp`, approve the `context` server, and complete the Context.dev OAuth flow in your browser. Then run one of the prompts below. Claude should call a `context` MCP tool and return a sourced result. Loading the plugin with `--plugin-dir` keeps the test isolated to that session.
 
@@ -39,9 +33,11 @@ Use Context.dev to retrieve the brand profile for linear.app, including its logo
 - Guidance that routes each request to the smallest suitable Context.dev tool
 - Search, sourced answers, news, scraping, crawling, extraction, parsing, brand, company, people, screenshot, usage, request-log, monitor, webhook, feedback, and batch workflows
 
-## Grok Build
+## Releases
 
-The [`grok/`](grok) folder is the Context.dev plugin for Grok Build. It uses the same hosted MCP server, without the Claude profile, and adds skills that route Grok's web search, page reading, and lead enrichment to Context.dev. See [grok/README.md](grok/README.md).
+This branch contains only the Claude plugin. The existing Anthropic directory listing must track `release/claude-directory` with the plugin folder set to the repository root. Future Claude releases belong on this branch and must increment the manifest version.
+
+The [Grok Build plugin](https://github.com/context-dot-dev/claude-plugin/tree/main/grok) remains on `main`. Keep its files outside this Claude release branch so the directory scans only Claude components.
 
 ## People data
 
