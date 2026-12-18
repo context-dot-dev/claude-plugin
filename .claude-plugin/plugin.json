@@ -1,8 +1,8 @@
 {
   "name": "context-dev",
   "displayName": "Context.dev",
-  "version": "1.4.1",
-  "description": "Give Claude live web and document context through search, research, scraping, crawling, parsing, brand, company and people intelligence, monitoring, usage, and request logs.",
+  "version": "2.0.0",
+  "description": "Search the web, news, papers, people and companies, read pages, extract JSON and check usage with Context.dev.",
   "author": {
     "name": "Context.dev",
     "email": "hello@context.dev"
@@ -17,11 +17,7 @@
     "web-research",
     "web-scraping",
     "structured-extraction",
-    "document-parsing",
-    "brand-intelligence",
     "people-enrichment",
-    "monitoring",
-    "batches",
     "mcp"
   ]
 }

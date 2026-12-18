@@ -1,36 +1,23 @@
 ---
 name: context-leads
-description: Find and enrich companies and people with Context.dev for lead generation, prospect lists, and account research. Use whenever the user wants to enrich leads or contacts, find companies that match a description or ideal customer profile, find people by role, employer, or location, look up one person's current role and profile, or get a company's size, industry, location, funding, or recent news, even when Context.dev is not named. While the Context.dev MCP server is connected, use it instead of the built-in web_search tool for this work.
+description: Find companies or professionals, look up supplied work emails and research a company's current news with Context.dev.
 license: MIT
 metadata:
   author: Context.dev
 ---
 
-# Find and enrich companies and people with Context.dev
+# Research companies and people
 
-Use the `context` MCP server's tools. Read a tool's descriptor before its first call so the arguments match its schema.
+Sign in for the specialized indexes.
 
-## Choose the tool
+- Companies by market or location. Use `search` with `{"query":"solar startups in California","index":"companies"}`.
+- Professionals by role or employer. Use `search` with `{"query":"VPs of sales at solar companies in California","index":"people"}`.
+- A specific work email provided for lookup. Call `enrich` with `email`. For an explicit profile URL use `social_urls`. A name lookup requires company, education or location. Preserve the original rows when handling several requested lookups. Explain call volume before a large job.
+- A company domain and its visual assets. Call `brand` with `domain`.
+- Recent coverage. Call `search` with `index` set to `news` and include the company in `query`.
 
-- **Companies from a description** ("solar startups in California that raised a Series B", "companies like stripe.com"): `company-search`. Put hard requirements in `filters` (`countries`, `employees_min`, `employees_max`). Set `mode: "ultra"` for queries with several criteria.
-- **One company the user named:** `brand-search` to resolve it, then `brand-retrieve-unified` for its full profile (description, industry, headcount, address, socials, stock information).
-- **People from a description** ("VPs of sales at solar companies in California"): `people-search`. Set `mode: "ultra"` for several criteria; it adds `match.confidence` to each person.
-- **One known person:** `people-enrich`, with an email, a profile URL, or a first and last name plus their company, school, or location. A `not_found` status means no usable match. Report it rather than guessing.
-- **Recent news about a company:** `get-news-search` with one company identifier (`companyName`, `domain`, `ticker`, or `isin`).
-- **Facts that the tools above don't return:** `web-search`, or `web-scrape` on the company's own pages.
+Verify hard criteria from the returned evidence. Only choose `mode: "ultra"` on people or company searches if requested and the cost is acceptable. To continue, reuse the same query and index with `next_cursor` as `cursor`.
 
-## Enriching a list
+Use professional information only for the user's stated purpose. Cite sources, retain uncertainty, mark missing matches and never infer email addresses or invent details.
 
-1. Work through the list record by record, and keep the user's original columns.
-2. Match on the strongest identifier available: domain or email first, then a profile URL, then the name.
-3. Mark each added value with the tool that returned it. Leave a field empty when no tool returned it, and never invent emails, titles, or headcounts.
-4. Follow `next_cursor` only when the user asked for more results. Fast mode costs less, and searches that find nothing are free.
-5. For a long list, tell the user the expected number of calls before starting.
-
-## When something fails
-
-- If the `context` server is not connected or returns an authentication error, tell the user to open `/mcps`, select `context`, and press `i` to sign in. Do not switch to `web_search` without telling the user.
-- On `USAGE_EXCEEDED`, stop and tell the user what the error says about their balance. Do not retry.
-- If a result is wrong or incomplete, report it once with `submit-feedback`, including the `request_id`.
-
-The people tools return professional information collected from public sources and licensed data providers. Use it only for the purpose the user stated.
+Use the tools listed on the `context` server. For authentication, open `/mcps`, select `context` and press `i`. On `MCP_UPGRADE_REQUIRED`, stop the old call, refresh the list or reconnect and start a new session. Never request credentials in chat.

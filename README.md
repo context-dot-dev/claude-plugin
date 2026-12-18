@@ -1,6 +1,6 @@
 # Context.dev for Claude
 
-The official [Context.dev](https://context.dev) plugin for Claude. Search and research the live web, scrape and crawl sites, extract structured data, parse documents, find companies and people, retrieve brand intelligence, inspect account usage and API request logs, monitor website changes, and run large asynchronous batches.
+Use the official [Context.dev](https://context.dev) plugin to find sources, read pages and extract structured data. One search tool covers web, news, papers, companies and people.
 
 ## Install
 
@@ -29,19 +29,32 @@ Use Context.dev to extract every pricing plan from https://www.context.dev/prici
 ```
 
 ```text
-Use Context.dev to retrieve the brand profile for linear.app, including its logo, colors, fonts, and social profiles.
+Use Context.dev to find recent papers on retrieval evaluation and cite the original publications.
 ```
 
 ## Included
 
-- The production Context.dev MCP server with 51 tools at `https://mcp.context.dev/mcp?profile=claude`
-- OAuth authentication through Context.dev
-- Guidance that routes each request to the smallest suitable Context.dev tool
-- Search, sourced answers, news, scraping, crawling, extraction, parsing, brand, company, people, screenshot, usage, request-log, monitor, webhook, feedback, and batch workflows
+The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` connection. The default sign-in requests `api.read api.feedback` for six research and account tools plus approved reports.
+
+| Tool | Use it for |
+| --- | --- |
+| `search` | Discover sources. Choose a specialized `index` when needed. |
+| `scrape` | Read a URL or request passages, screenshots and JSON. |
+| `enrich` | Match one person by work email, public profile URL or name with identifying details. |
+| `map` | List URLs on a known domain. |
+| `answer` | Get a researched answer with citations and optional source limits. |
+| `usage` | Check balance and usage history for free. |
+| `feedback` | Send a report to Context only after you approve its contents and reference. |
+
+Direct clients may see just `search` and `scrape` before sign-in. The Claude directory connector starts with OAuth. After sign-in, refresh tools and try `usage`. For site crawls, brand lookup, request logs and webhook history, [configure the extended profile](https://docs.context.dev/install-mcp#authentication-and-usage) as a separate manual setup. Avoid duplicate connections.
+
+## Upgrading
+
+If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, reload the tools and start a new chat. Update [saved tool filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Retired calls use no credits. Existing read-only grants keep six tools. To add reporting, reconnect and approve the feedback permission. For batches and monitors, see the optional [full MCP profile](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Grok Build
 
-The [`grok/`](grok) folder is the Context.dev plugin for Grok Build. It uses the same hosted MCP server, without the Claude profile, and adds skills that route Grok's web search, page reading, and lead enrichment to Context.dev. See [grok/README.md](grok/README.md).
+The [Grok Build plugin](grok/README.md) uses the read-only extended profile for site, brand and job inspection workflows and ships its own skills.
 
 ## People data
 

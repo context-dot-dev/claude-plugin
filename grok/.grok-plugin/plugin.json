@@ -1,7 +1,7 @@
 {
   "name": "context-dev",
-  "version": "1.0.0",
-  "description": "Live web data for Grok Build from Context.dev: search the web, news and research papers, read any page as clean Markdown, find and enrich companies and people, parse documents, and pull brand data, through the hosted Context.dev MCP server. Sign in with your Context.dev account on first use; no API key to paste.",
+  "version": "2.0.0",
+  "description": "Use Context.dev to find sources, read pages, research sites, look up companies and people, extract JSON and check usage in Grok Build.",
   "author": {
     "name": "Context.dev",
     "url": "https://github.com/context-dot-dev"
