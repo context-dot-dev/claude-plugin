@@ -34,16 +34,18 @@ Use Context.dev to find recent papers on retrieval evaluation and cite the origi
 
 ## Included
 
-The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` connection. Its signed-in catalog has four read-only tools.
+The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` connection. Its signed-in catalog has six read-only tools.
 
 | Tool | Use it for |
 | --- | --- |
 | `search` | Discover sources. Choose a specialized `index` when needed. |
 | `scrape` | Read a URL or request passages, screenshots and JSON. |
-| `enrich` | Look up a professional profile from a supplied work email. |
+| `enrich` | Match one person by work email, public profile URL or name with identifying details. |
+| `map` | List URLs on a known domain. |
+| `answer` | Get a researched answer with citations and optional source limits. |
 | `usage` | Check balance and usage history for free. |
 
-Direct clients may see just `search` and `scrape` before sign-in. The Claude directory connector starts with OAuth. After sign-in, refresh tools and try `usage`. For site research and brand lookup, [configure the extended profile](https://docs.context.dev/install-mcp#authentication-and-usage) as a separate manual setup. Avoid duplicate connections.
+Direct clients may see just `search` and `scrape` before sign-in. The Claude directory connector starts with OAuth. After sign-in, refresh tools and try `usage`. For site crawls, brand lookup, request logs and webhook history, [configure the extended profile](https://docs.context.dev/install-mcp#authentication-and-usage) as a separate manual setup. Avoid duplicate connections.
 
 ## Upgrading
 

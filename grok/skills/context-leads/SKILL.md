@@ -12,7 +12,7 @@ Sign in for the specialized indexes.
 
 - Companies by market or location. Use `search` with `{"query":"solar startups in California","index":"companies"}`.
 - Professionals by role or employer. Use `search` with `{"query":"VPs of sales at solar companies in California","index":"people"}`.
-- A specific work email provided for lookup. Call `enrich` with `email`. Preserve the original rows when handling several requested lookups. Explain call volume before a large job.
+- A specific work email provided for lookup. Call `enrich` with `email`. For an explicit profile URL use `social_urls`. A name lookup requires company, education or location. Preserve the original rows when handling several requested lookups. Explain call volume before a large job.
 - A company domain and its visual assets. Call `brand` with `domain`.
 - Recent coverage. Call `search` with `index` set to `news` and include the company in `query`.
 

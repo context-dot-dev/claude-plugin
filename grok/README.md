@@ -42,10 +42,10 @@ Extract every pricing plan from https://www.context.dev/pricing as JSON.
 | --- | --- |
 | `context-search` | `search` for sources, reporting and papers, `answer` for sourced research |
 | `context-scrape` | `scrape` to read pages, `map` for URLs and `crawl` for linked pages |
-| `context-leads` | `search` for companies or professionals, `enrich` for a supplied work email |
+| `context-leads` | `search` for companies or professionals, `enrich` for one supplied professional identity |
 | `context-dev` | `brand` for assets by domain, `usage` for credits and history |
 
-For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. The plugin cannot change jobs. To opt into `manage_batch` and `manage_monitor`, use a manual connection at `https://mcp.context.dev/mcp?profile=full&auth=required` with `api.read` and `api.write` instead of the bundled server. Review every change before it runs. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
+For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. Use `logs` to diagnose a request and `webhooks` to check delivery history. The bundled connection blocks writes. To opt into `manage_batch`, `manage_monitor`, `feedback`, `retry_webhook` and `interact`, use a manual connection at `https://mcp.context.dev/mcp?profile=full&auth=required` with `api.read` and `api.write` instead of the bundled server. Review every change before it runs. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Upgrading
 
