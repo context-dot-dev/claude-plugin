@@ -51,7 +51,7 @@ If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, 
 
 ## Grok Build
 
-The [Grok Build plugin](grok/README.md) uses the extended profile for site and brand workflows and ships its own skills.
+The [Grok Build plugin](grok/README.md) uses the read-only extended profile for site, brand and job inspection workflows and ships its own skills.
 
 ## People data
 

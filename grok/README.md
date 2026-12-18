@@ -45,15 +45,15 @@ Extract every pricing plan from https://www.context.dev/pricing as JSON.
 | `context-leads` | `search` for companies or professionals, `enrich` for a supplied work email |
 | `context-dev` | `brand` for assets by domain, `usage` for credits and history |
 
-For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. Use `manage_batch` or `manage_monitor` only with write access and explicit approval. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
+For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. The plugin cannot change jobs. To opt into `manage_batch` and `manage_monitor`, use a manual connection at `https://mcp.context.dev/mcp?profile=full&auth=required` with `api.read` and `api.write` instead of the bundled server. Review every change before it runs. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Upgrading
 
-If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free. The full profile lists ten read tools plus two more with write access.
+If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free. The bundled connection lists ten tools and blocks changes even with a previously granted write token.
 
 ## Network and credentials
 
-- **Endpoint:** the plugin's only network connection is the hosted MCP server at `https://mcp.context.dev/mcp?profile=full`, declared in `.mcp.json`. Context.dev fetches the pages and data your requests ask for.
+- **Endpoint:** the plugin's only network connection is the hosted MCP server at `https://mcp.context.dev/mcp?profile=full&read_only=true`, declared in `.mcp.json`. Context.dev fetches the pages and data your requests ask for.
 - **Credentials:** OAuth through Context.dev. Grok Build stores the token in `~/.grok/mcp_credentials.json`. The plugin reads no files, environment variables, or secrets on your machine, and it ships no hooks, scripts, or binaries.
 - **Cost:** keyless calls are rate limited and free. Signed-in operations can use account credits.
 
