@@ -6,7 +6,7 @@ Find a primary source, read the relevant passage and cite it. This plugin pairs 
 
 The feedback tool can send a problem report or feature request to the Context support team on your behalf. It creates a report containing a category, your note, and a reference such as a request ID or public URL. Claude should show you those details and ask for your approval before sending. Drafting a report in chat does not send it.
 
-Feedback is the only tool that can submit a report. The other six tools are read-only. None of the seven tools can delete records, publish posts, make payments, or change access permissions. Research calls can use workspace credits.
+The research tools send your search terms, page addresses or lookup details to Context to retrieve results. Research calls can use workspace credits. The usage tool retrieves your credit balance and usage history. Only feedback creates a support report.
 
 ## Get started
 
@@ -32,7 +32,7 @@ If you used an earlier version, refresh the connection in Claude and start a new
 | usage | Check remaining credits, limits and usage history for free. |
 | feedback | Send an approved report to the Context support team on your behalf. |
 
-Read-only connections omit feedback. Before sign-in, some clients show only search and scrape.
+Tool availability depends on your connection permissions. Before sign-in, some clients show only search and scrape. If feedback is unavailable, you can still draft a report in chat.
 
 ## People data
 
