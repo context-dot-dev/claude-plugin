@@ -1,6 +1,6 @@
 # Context.dev for Grok Build
 
-The official [Context.dev](https://context.dev) plugin for [Grok Build](https://docs.x.ai/build/overview). It connects Grok Build to the hosted Context.dev MCP server and adds skills that route web work to it: searching the web, news, and research papers; reading any page as clean Markdown or structured JSON; mapping and crawling sites; finding and enriching companies and people; parsing documents; brand data; and website monitoring.
+The official [Context.dev](https://context.dev) plugin for [Grok Build](https://docs.x.ai/build/overview) connects to the extended Context.dev MCP profile. Use it for current sources, structured page reads, site research, companies and people.
 
 ## Install
 
@@ -29,7 +29,7 @@ Find the latest funding news for Ramp and cite the sources.
 ```
 
 ```text
-Enrich these leads with each person's current title, company size, and company headquarters: jane@acme.com, john@globex.com
+Find companies working on commercial solar installations in Ontario. Include source URLs and flag uncertain matches.
 ```
 
 ```text
@@ -40,18 +40,22 @@ Extract every pricing plan from https://www.context.dev/pricing as JSON.
 
 | Skill | Use it for |
 | --- | --- |
-| `context-search` | Web search, news, sourced JSON answers, and research papers |
-| `context-scrape` | Reading one page, mapping a site's URLs, crawling linked pages, and large batches |
-| `context-leads` | Finding companies and people, enriching leads and contacts, and company news |
-| `context-dev` | Document parsing, brand data, monitors, credit usage, and API request logs |
+| `context-search` | `search` for sources, reporting and papers, `answer` for sourced research |
+| `context-scrape` | `scrape` to read pages, `map` for URLs and `crawl` for linked pages |
+| `context-leads` | `search` for companies or professionals, `enrich` for a supplied work email |
+| `context-dev` | `brand` for assets by domain, `usage` for credits and history |
 
-While the plugin is enabled, its skills tell Grok to use Context.dev instead of the built-in `web_search` and `web_fetch` tools for web work. Posts on X still go to `x_search`.
+For posts on X, use `x_search`. For persistent monitors and batch jobs, use the API or dashboard.
+
+## Upgrading
+
+If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free and confirm eight tools are available.
 
 ## Network and credentials
 
-- **Endpoint:** the plugin's only network connection is the hosted MCP server at `https://mcp.context.dev/mcp`, declared in `.mcp.json`. Context.dev fetches the pages and data your requests ask for.
+- **Endpoint:** the plugin's only network connection is the hosted MCP server at `https://mcp.context.dev/mcp?profile=full`, declared in `.mcp.json`. Context.dev fetches the pages and data your requests ask for.
 - **Credentials:** OAuth through Context.dev. Grok Build stores the token in `~/.grok/mcp_credentials.json`. The plugin reads no files, environment variables, or secrets on your machine, and it ships no hooks, scripts, or binaries.
-- **Cost:** tool calls use the Context.dev credits on your account. Company and people searches that find no matches are free.
+- **Cost:** keyless calls are rate limited and free. Signed-in operations can use account credits.
 
 ## People data
 
