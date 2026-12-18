@@ -2,7 +2,7 @@
   "mcpServers": {
     "context": {
       "type": "http",
-      "url": "https://mcp.context.dev/mcp?profile=claude"
+      "url": "https://mcp.context.dev/mcp"
     }
   }
 }

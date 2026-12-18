@@ -1,8 +1,8 @@
 {
   "name": "context-dev",
   "displayName": "Context.dev",
-  "version": "1.4.3",
-  "description": "Give Claude live web and document context through search, research, scraping, crawling, parsing, brand, company and people intelligence, monitoring, usage, and request logs.",
+  "version": "2.0.0",
+  "description": "Find primary sources, read pages, extract structured data, and research companies and people with Context.dev. Check credit usage and send approved feedback.",
   "author": {
     "name": "Context.dev",
     "email": "hello@context.dev"
@@ -13,15 +13,12 @@
   "privacyPolicyUrl": "https://www.context.dev/privacy",
   "keywords": [
     "context-dev",
-    "web-search",
     "web-research",
+    "web-search",
     "web-scraping",
     "structured-extraction",
-    "document-parsing",
-    "brand-intelligence",
+    "company-research",
     "people-enrichment",
-    "monitoring",
-    "batches",
     "mcp"
   ]
 }
