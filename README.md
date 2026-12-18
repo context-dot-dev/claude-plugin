@@ -34,7 +34,7 @@ Use Context.dev to find recent papers on retrieval evaluation and cite the origi
 
 ## Included
 
-The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` connection. Its signed-in catalog has six read-only tools.
+The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` connection. The default sign-in requests `api.read api.feedback` for six research and account tools plus approved reports.
 
 | Tool | Use it for |
 | --- | --- |
@@ -44,12 +44,13 @@ The plugin keeps the existing `https://mcp.context.dev/mcp?profile=claude` conne
 | `map` | List URLs on a known domain. |
 | `answer` | Get a researched answer with citations and optional source limits. |
 | `usage` | Check balance and usage history for free. |
+| `feedback` | Send a report to Context only after you approve its contents and reference. |
 
 Direct clients may see just `search` and `scrape` before sign-in. The Claude directory connector starts with OAuth. After sign-in, refresh tools and try `usage`. For site crawls, brand lookup, request logs and webhook history, [configure the extended profile](https://docs.context.dev/install-mcp#authentication-and-usage) as a separate manual setup. Avoid duplicate connections.
 
 ## Upgrading
 
-If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, reload the tools and start a new chat. Update [saved tool filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Retired calls use no credits. The bundled Claude profile stays read-only. For batches and monitors, see the optional [full MCP profile](https://docs.context.dev/install-mcp#batches-and-monitors).
+If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, reload the tools and start a new chat. Update [saved tool filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Retired calls use no credits. Existing read-only grants keep six tools. To add reporting, reconnect and approve the feedback permission. For batches and monitors, see the optional [full MCP profile](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Grok Build
 
