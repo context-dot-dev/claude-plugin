@@ -3,7 +3,7 @@
     "context": {
       "type": "http",
       "url": "https://mcp.context.dev/mcp?profile=full",
-      "note": "Search and read pages before sign-in. Sign in with OAuth and refresh for eight read-only tools including site discovery and brand lookup."
+      "note": "Search and read pages before sign-in. Sign in with OAuth and refresh for ten read tools. Write access adds manage_batch and manage_monitor."
     }
   }
 }

@@ -47,7 +47,7 @@ Direct clients may see just `search` and `scrape` before sign-in. The Claude dir
 
 ## Upgrading
 
-If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, reload the tools and start a new chat. Update [saved tool filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Retired calls use no credits. Manage batches and monitors through the API or dashboard.
+If a call returns `MCP_UPGRADE_REQUIRED`, update the plugin, reconnect Context, reload the tools and start a new chat. Update [saved tool filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Retired calls use no credits. The bundled Claude profile stays read-only. For batches and monitors, see the optional [full MCP profile](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Grok Build
 

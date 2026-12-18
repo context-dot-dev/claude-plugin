@@ -45,11 +45,11 @@ Extract every pricing plan from https://www.context.dev/pricing as JSON.
 | `context-leads` | `search` for companies or professionals, `enrich` for a supplied work email |
 | `context-dev` | `brand` for assets by domain, `usage` for credits and history |
 
-For posts on X, use `x_search`. For persistent monitors and batch jobs, use the API or dashboard.
+For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. Use `manage_batch` or `manage_monitor` only with write access and explicit approval. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 ## Upgrading
 
-If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free and confirm eight tools are available.
+If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free. The full profile lists ten read tools plus two more with write access.
 
 ## Network and credentials
 

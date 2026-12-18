@@ -1,17 +1,17 @@
 ---
 name: context-dev
-description: Look up a brand by domain, check Context.dev account usage or diagnose a connection problem in Grok Build.
+description: Looks up a brand by domain, checks usage and manages Context.dev jobs. Use when checking a connection, inspecting batches or scheduling monitors in Grok Build.
 license: MIT
 metadata:
   author: Context.dev
 ---
 
-# Brand and account lookups
+# Brand, account and job tools
 
 - To find logos or colors, call `brand` with a bare domain such as `{"domain":"linear.app"}`. Return available assets and distinguish detected colors from official guidelines. If a name is ambiguous, use the `context-leads` skill to identify the company first.
 - To check the account, call `usage` with `{}` for the balance and next refill or `{"since":"7d","by":"endpoint"}` for history. These checks cost no credits.
 - If a call returns `USAGE_EXCEEDED`, explain the balance and wait for available credits. On a rate limit, respect the retry delay. Preserve the request ID for support.
-- The hosted tools are read-only. Use the dashboard or API for recurring monitors, batch jobs and request logs.
+- Inspect async jobs with `batch` and recurring checks with `monitor`. For user-approved changes, use `manage_batch` or `manage_monitor` with write access. Confirm the target, costs and schedule first. Keep the `idempotency_key` with the exact batch payload. On `OUTCOME_UNKNOWN` check existing work before taking any further action. See [job examples](https://docs.context.dev/install-mcp#batches-and-monitors).
 
 The plugin requests the extended profile. If you only see `search` and `scrape`, sign in and refresh the tools.
 
