@@ -3,7 +3,7 @@
     "context": {
       "type": "http",
       "url": "https://mcp.context.dev/mcp?profile=full&read_only=true",
-      "note": "Search and read pages before sign-in. Sign in with OAuth and refresh for ten read tools. The bundled connection cannot change jobs."
+      "note": "Search and read pages before sign-in. Sign in with OAuth and refresh to inspect jobs, request logs and webhook deliveries. The bundled connection is read-only."
     }
   }
 }

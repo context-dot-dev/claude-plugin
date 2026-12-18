@@ -49,7 +49,7 @@ For posts on X, use `x_search`. Inspect work with `batch` or `monitor`. Use `log
 
 ## Upgrading
 
-If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free. The bundled connection lists ten tools and blocks changes even with a previously granted write token.
+If you receive `MCP_UPGRADE_REQUIRED`, update the plugin, refresh the tool list or reconnect Context and open a new session. Check [saved filters](https://docs.context.dev/install-mcp#upgrade-an-existing-connection). Before sign-in, direct clients may only list `search` and `scrape`. After sign-in, check `usage` for free. The bundled connection includes request logs and webhook delivery history. It blocks changes even with a previously granted write token.
 
 ## Network and credentials
 
