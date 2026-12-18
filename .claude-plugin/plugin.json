@@ -1,8 +1,8 @@
 {
   "name": "context-dev",
   "displayName": "Context.dev",
-  "version": "2.0.1",
-  "description": "Find primary sources, read pages, extract structured data, and research companies and people. Check credit usage and send feedback with your approval.",
+  "version": "2.0.2",
+  "description": "Search the web, read pages, research people and companies, and check credits. With your approval, the feedback tool can send a problem report or feature request to the Context team on your behalf.",
   "author": {
     "name": "Context.dev",
     "email": "hello@context.dev"

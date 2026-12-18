@@ -2,9 +2,15 @@
 
 Find a primary source, read the relevant passage and cite it. This plugin pairs a research skill with the standard Context MCP connection.
 
+## What this plugin can send on your behalf
+
+The feedback tool can send a problem report or feature request to the Context support team on your behalf. It creates a report containing a category, your note, and a reference such as a request ID or public URL. Claude should show you those details and ask for your approval before sending. Drafting a report in chat does not send it.
+
+Feedback is the only tool that can submit a report. The other six tools are read-only. None of the seven tools can delete records, publish posts, make payments, or change access permissions. Research calls can use workspace credits.
+
 ## Get started
 
-Choose the plugin in Claude’s directory and follow the sign-in prompt. Review the permissions, then start a new chat and ask, “How many credits do I have left?” This checks the connection without spending credits. Research calls can use workspace credits.
+Choose the plugin in Claude’s directory and follow the sign-in prompt. Review the permissions, then start a new chat and ask, “How many credits do I have left?” This checks the connection without spending credits.
 
 If you used an earlier version, refresh the connection in Claude and start a new chat. You only need one connection.
 
@@ -24,7 +30,7 @@ If you used an earlier version, refresh the connection in Claude and start a new
 | answer | Get a researched answer with citations. |
 | enrich | Look up a professional using supplied identifying details. |
 | usage | Check remaining credits, limits and usage history for free. |
-| feedback | Send an issue or feature request after approving the report. |
+| feedback | Send an approved report to the Context support team on your behalf. |
 
 Read-only connections omit feedback. Before sign-in, some clients show only search and scrape.
 
