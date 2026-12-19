@@ -1,4 +1,4 @@
-# Context.dev for Claude
+# [![Context.dev Claude Code Plugin](docs/assets/context-dev-claude-code.png)](https://www.context.dev/)
 
 Use the official [Context.dev](https://context.dev) plugin to find sources, read pages and extract structured data. One search tool covers web, news, papers, companies and people.
 
